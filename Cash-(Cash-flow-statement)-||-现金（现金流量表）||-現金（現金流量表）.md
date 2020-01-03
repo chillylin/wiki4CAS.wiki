@@ -1,6 +1,6 @@
 # Standards: 
 现金，是指企业库存现金以及可以随时用于支付的存款。（中国企业会计准则第31号第二条）  
-_Cash is the banknotes held on the premises of the enterprise and the deposits which can be used to pay anytime. (Simple Translation)_
+_Cash is the banknotes held on the premises of the enterprise and the deposits which can be used to pay anytime. (Simple Translation from CAS 31, Section 2)_
 
 
 現金 包括庫存現金及活期存款。（國際會計準則第七號第6條）(This is an exact translation from IAS6 Para 6, therefore, no translation is provided)
