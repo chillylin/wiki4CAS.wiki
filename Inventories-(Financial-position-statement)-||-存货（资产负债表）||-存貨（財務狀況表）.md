@@ -1,7 +1,7 @@
 # Standards
 ## Definition:   
 存货， 是指企业在日常活动中持有以备出售的产成品或商品、处在生产过程中的在产品、 在生产过程或提供劳务过程中耗用的材料和物料等。（中国企业会计准则第1号第三条）    
-_Inventory is, for the purpose of the daily operations of an enterprise, the final product or commodity held for sale, the working-in-progress, or raw material and consumables for the process of production or service rendering.  (Simple Translation)_
+_Inventory is, for the purpose of the daily operations of an enterprise, the final product or commodity held for sale, the working-in-progress, or raw material and consumables for the process of production or service rendering.  (Simple Translation for CAS 1 s3)_
 
 
 存貨 係指符合下列任一條件之資產：  
@@ -22,7 +22,7 @@ Inventories are assets:
 （二）通过建造合同归集的存货成本，适用《企业会计准则第15 号——建造合同》。  （中国企业会计准则第1号第二条）   
 _Other related accounting standards apply for the following items:  
 (a) Consumable biologic assets, CAS 5 applies  
-(b) Cost of inventory for construction contracts, CAS 15 applies. ( CAS1, Section 2)_
+(b) Cost of inventory for construction contracts, CAS 15 applies. ( CAS1, S 2)_
 
 下列企業所持有存貨之衡量不適用本準則：  
 (a) 依公認產業慣例以淨變現價值衡量之農產加工品與林產加工品、收成後農業產品及礦產品與礦產品製品之生產者。 當此類存貨以淨變現價值衡量時，其價值變動數係於變動發生當期認列於損益。  
