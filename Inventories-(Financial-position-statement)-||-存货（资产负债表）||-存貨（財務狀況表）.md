@@ -8,12 +8,12 @@ _Inventory is, for the purpose of the daily operations of an enterprise, the fin
 (a) 持有供正常營業過程出售者；  
 (b) 正在製造過程中以供前述銷售者；或  
 (c) 將於製造過程或勞務提供過程中消耗之原料或物料（耗材） 。  （國際會計準則第二號第6條）  
-(This is an exact translation from IAS2 Para 6, therefore, no translation is provided)
+(This is an exact translation from IAS2 p6, therefore, no translation is provided)
 
 Inventories are assets:  
 (a) held for sale in the ordinary course of business;  
 (b) in the process of production for such sale; or  
-(c) in the form of materials or supplies to be consumed in the production process or in the rendering of services. (IAS 2 Para 6)
+(c) in the form of materials or supplies to be consumed in the production process or in the rendering of services. (IAS 2 P6)
 
 ## Scope
 
@@ -22,7 +22,7 @@ Inventories are assets:
 （二）通过建造合同归集的存货成本，适用《企业会计准则第15 号——建造合同》。  （中国企业会计准则第1号第二条）   
 _Other related accounting standards apply for the following items:  
 (a) Consumable biologic assets, CAS 5 applies  
-(b) Cost of inventory for construction contracts, CAS 15 applies. ( CAS1, S 2)_
+(b) Cost of inventory for construction contracts, CAS 15 applies. ( CAS1, s2)_
 
 下列企業所持有存貨之衡量不適用本準則：  
 (a) 依公認產業慣例以淨變現價值衡量之農產加工品與林產加工品、收成後農業產品及礦產品與礦產品製品之生產者。 當此類存貨以淨變現價值衡量時，其價值變動數係於變動發生當期認列於損益。  
@@ -31,7 +31,7 @@ _Other related accounting standards apply for the following items:
 
 This Standard does not apply to the measurement of inventories held by:  
 (a) producers of agricultural and forest products, agricultural produce after harvest, and minerals and mineral products, to the extent that they are measured at net realisable value in accordance with well‑established practices in those industries. When such inventories are measured at net realisable value, changes in that value are recognised in profit or loss in the period of the change.  
-(b)commodity broker‑traders who measure their inventories at fair value less costs to sell. When such inventories are measured at fair value less costs to sell, changes in fair value less costs to sell are recognised in profit or loss in the period of the change.(IAS 2 Para 3)
+(b)commodity broker‑traders who measure their inventories at fair value less costs to sell. When such inventories are measured at fair value less costs to sell, changes in fair value less costs to sell are recognised in profit or loss in the period of the change. (IAS 2 p3)
 
 
 # Differences:  
