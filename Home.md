@@ -7,3 +7,8 @@ Terminologies in CAS are presented as Simplified Chinese and are translated to E
 中國企業會計準則術語以簡體中文呈現，並附上直譯。國際財報準則（台灣翻譯版）術語，以正題中文呈現。國際財報準則術語，以英文呈現。
 
 This project is currently maintained by me, an ACCA (IFRS stream) and MPAcc(NZ) with auditing experience in China. All the contents only reflect my understandings. No content is provided as professional advice. 
+
+Abbreviations can be found [here](https://github.com/chillylin/wiki4CAS/wiki/Abbreviations).  
+缩写和引用格式在[这里](https://github.com/chillylin/wiki4CAS/wiki/Abbreviations).  
+A brief introduction about the structure of CAS can be found [here](https://github.com/chillylin/wiki4CAS/wiki/The-structure-of-CAS).   
+中国企业会计准则结构在[这里](https://github.com/chillylin/wiki4CAS/wiki/The-structure-of-CAS). 
