@@ -4,8 +4,8 @@
 投资性房地产，是指为赚取租金或资本增值，或两者兼有而持有的房地产。投资性房地产应当能够单独计量和出售。 (企业会计准则第3号 第二条)  
 _Investment property is real estate which is held to earn rentals or for capital appreciation or both. Investment property shall be able to be measured and sold independently. (CAS 3 Section 2)_
 
-Investment property is property (land or a building—or part of a building—or both) held (by the owner or by the lessee as a right-of-use asset ) to earn rentals or for capital appreciation or both, rather than for:
-(a)use in the production or supply of goods or services or for administrative purposes; or
+Investment property is property (land or a building—or part of a building—or both) held (by the owner or by the lessee as a right-of-use asset ) to earn rentals or for capital appreciation or both, rather than for:  
+(a)use in the production or supply of goods or services or for administrative purposes; or  
 (b)sale in the ordinary course of business. (IAS 40 p 5)
 
 投資性不動產 係指為賺取租金或資本增值或兩者兼具，而由所有者或融資租賃之承租人所持有之不動產（土地或建築物之全部或一部分，或兩者皆有），而非：  
