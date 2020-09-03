@@ -20,5 +20,6 @@ IAS 19 para 8
 
 # Differences
 CAS9v2006 is different from IAS since its definition excluded **termination benefits**. 
-CAS9v2014 is similar to IAS19. 
+
+CAS9v2014 is similar to IAS19.
 
